@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOBAR OASIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>نوبار اواديس</h1>
+        <P>اواديس نوبار جولفايان</P>
+        <br><br>
+        <p>GOOD FOOD. GREAT MOMENTS</p> 
+    </header>
+<main class="menu-layout">
+
+    <aside class="menu-sidebar">
+
+        <h3>MENU CATEGORIES</h3>
+
+        <button class="menu-tab active"
+            onclick="showMenu('sandwiches', this)">
+            SANDWICHES
+            <span>السندويشات</span>
+        </button>
+
+        <button class="menu-tab"
+            onclick="showMenu('drinks', this)">
+            DRINKS
+            <span>المشروبات</span>
+        </button>
+
+        <button class="menu-tab"
+            onclick="showMenu('spices', this)">
+            SPICES
+            <span>البهارات</span>
+        </button>
+
+        <button class="menu-tab"
+            onclick="showMenu('meat', this)">
+            MEAT BY WEIGHT
+            <span>اللحومات بالوزن</span>
+        </button>
+
+    </aside>
+
+
+    <section class="menu-content">
+
+        <div id="sandwiches" class="menu-panel active">
+ <h2>OUR MENU</h2>
+
+        <!-- Category 1 -->
+        <div class="menu-category">
+            <h3 class="category-title">COLD CUTS | اللحوم الباردة</h3>
+
+            <div class="menu-grid">
+                <div class="item">
+                    <div class="item-info">
+                        <h3>بسطرما</h3>
+                        <p class="english-name">PASTRAMI</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>250</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>200</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>حبش مدخن</h3>
+                        <p class="english-name">SMOKED TURKEY</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>عجل مدخن</h3>
+                        <p class="english-name">SMOKED BEEF</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>سلامي</h3>
+                        <p class="english-name">SALAMI</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>مرتديلا زيتون</h3>
+                        <p class="english-name">OLIVE MORTADELLA</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="menu-category">
+            <h3 class="category-title">HOT SANDWICHES | السندويشات الساخنة</h3>
+
+            <div class="menu-grid">
+
+                 <div class="item">
+                    <div class="item-info">
+                        <h3>سجق</h3>
+                        <p class="english-name">SUJUK</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>هوت دوغ</h3>
+                        <p class="english-name">HOT DOG</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>دجاج مسحب</h3>
+                        <p class="english-name">CHICKEN STRIPS</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                    <div class="item">
+                    <div class="item-info">
+                        <h3>نقانق</h3>
+                        <p class="english-name">SAUSAGES</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="item">
+                    <div class="item-info">
+                        <h3>قاورما</h3>
+                        <p class="english-name">QAWARMA</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>250</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>200</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="menu-category">
+            <h3 class="category-title">CHEESE | الأجبان</h3>
+
+            <div class="menu-grid">
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>قشقوان</h3>
+                        <p class="english-name">KASHKAVAL</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+                            <div class="price-row"><span>صمون صغير</span><span>150</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Category 4 -->
+        <div class="menu-category">
+            <h3 class="category-title">SPECIAL SANDWICHES | السندويشات الخاصة</h3>
+
+            <div class="menu-grid">
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>صب واي</h3>
+                        <p class="english-name">SUBWAY</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون كبير</span><span>350</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-info">
+                        <h3>تشيز برغر</h3>
+                        <p class="english-name">CHEESE BURGER</p>
+                        <div class="prices">
+                            <div class="price-row"><span>صمون برغر</span><span>350</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+
+
+        <div id="drinks" class="menu-panel">
+            <h2>DRINKS | المشروبات</h2>
+
+            <div class="extra-list">
+               
+        <div class="extra-list">
+
+            <div class="extra-item">
+                <span>كاسة عيران</span>
+                <span>50</span>
+            </div>
+
+            <div class="extra-item">
+                <span>عبوة عيران صغيرة</span>
+                <span>50</span>
+            </div>
+
+            <div class="extra-item">
+                <span>عبوة عيران كبيرة</span>
+                <span>150</span>
+            </div>
+
+            <div class="extra-item">
+                <span>كولا تنك</span>
+                <span>100</span>
+            </div>
+
+            <div class="extra-item">
+                <span>عصير</span>
+                <span>50</span>
+            </div>
+
+        </div>
+</div>
+        </div>
+
+
+        <div id="spices" class="menu-panel">
+            <h2>SPICES | البهارات</h2>
+
+           <div class="extra-item">
+                <span>بهارات سجق</span>
+                <span>200</span>
+            </div>
+
+            <div class="extra-item">
+                <span>بهارات برغر</span>
+                <span>200</span>
+            </div>
+
+            <div class="extra-item">
+                <span>بهارات نقانق</span>
+                <span>200</span>
+            </div>
+
+            <div class="extra-item">
+                <span>بهارات شيش</span>
+                <span>200</span>
+            </div>
+
+        </div>
+
+        <div id="meat" class="menu-panel">
+            <h2>MEAT BY WEIGHT | اللحومات بالوزن</h2>
+
+            <div class="extra-list">
+
+            <div class="extra-item">
+                <span>بسطرما</span>
+                <span>PASTRAMI</span>
+                <span>3750 / كغ</span>
+            </div>
+
+            <div class="extra-item">
+                <span>حبش مدخن</span>
+                <span>SMOKED TURKEY</span>
+                <span>1250 / كغ</span>
+            </div>
+
+            <div class="extra-item">
+                <span>عجل مدخن</span>
+                <span>SMOKED BEEF</span>
+                <span>1750 / كغ</span>
+            </div>
+
+            <div class="extra-item">
+                <span>سلامي</span>
+                <span>SALAMI</span>
+                <span>1750 / كغ</span>
+            </div>
+
+            <div class="extra-item">
+                <span>مرتديلا زيتون</span>
+                <span>OLIVE MORTADELLA</span>
+                <span>750 / كغ</span>
+            </div>
+
+            <div class="extra-item">
+                <span>سجق علب</span>
+                <span>SAUSAGES</span>
+                <span>1500 / كغ</span>
+            </div>
+
+             <div class="extra-item">
+                <span>سجق اكياس</span>
+                <span>SAUSAGES</span>
+                <span>1000 / كغ</span>
+            </div>
+
+            <div class="extra-item">
+                <span>سجق حبال</span>
+                <span>SAUSAGES</span>
+                <span>1600 / كغ</span>
+            </div>
+
+         <div class="extra-item">
+                <span>سجق مقدد</span>
+                <span>SAUSAGES</span>
+                <span>2000 / كغ</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+ <footer>
+        NOBAR AWDIES © 2026
+    </footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
