@@ -376,3 +376,41 @@ footer {
 #languageBtn:active {
     transform: scale(0.96);
 }
+
+@media (max-width: 600px) {
+
+    #languageBtn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: fit-content;
+        min-width: 105px;
+        height: 38px;
+
+        margin: 18px auto 0;
+        padding: 6px 18px;
+
+        font-size: 13px;
+        line-height: 1.5;
+        white-space: nowrap;
+
+        border-radius: 25px;
+        border: 1px solid #8F6B40;
+
+        background: transparent;
+        color: #C29A62;
+
+        transform: none;
+    }
+
+    #languageBtn:hover {
+        transform: none;
+    }
+
+    #languageBtn:active {
+        background-color: #C29A62;
+        color: #171411;
+    }
+
+}
