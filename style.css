@@ -351,3 +351,42 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+#languageBtn {
+    background: #705638;
+    color: #E9DDCA;
+    border: 1px solid #C29A62;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+#languageBtn:hover {
+    background: #8F6B40;
+}
+
+/* English language */
+
+.menu-layout {
+    direction: rtl;
+}
+
+body[data-language="en"] .menu-content,
+body[data-language="en"] .menu-sidebar {
+    direction: ltr;
+}
+
+body[data-language="en"] .menu-tab {
+    text-align: left;
+}
+
+body[data-language="en"] .menu-sidebar h3 {
+    text-align: left;
+}
+
+body[data-language="en"] .english-name {
+    display: none;
+}
