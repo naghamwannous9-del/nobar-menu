@@ -352,31 +352,33 @@ footer {
     }
 }
 
-#languageBtn {
-    background: transparent;
-    color: #C29A62;
-    border: 1px solid #8F6B40;
-    padding: 9px 22px;
-    border-radius: 30px;
+header #languageBtn {
+    display: block !important;
+    width: 125px !important;
+    height: 42px !important;
+
+    margin: 20px auto 0 !important;
+    padding: 8px 20px !important;
+
+    background: transparent !important;
+    color: #C29A62 !important;
+
+    border: 1px solid #8F6B40 !important;
+    border-radius: 25px !important;
+
+    font-family: 'Tajawal', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+
     cursor: pointer;
-    font-family: 'Tajawal', sans-serif;
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 1px;
-    transition: all 0.3s ease;
+    box-shadow: none !important;
+    transform: none !important;
 }
 
-#languageBtn:hover {
-    background-color: #C29A62;
-    color: #171411;
-    border-color: #C29A62;
-    transform: translateY(-2px);
+header #languageBtn:active {
+    background: #C29A62 !important;
+    color: #171411 !important;
 }
-
-#languageBtn:active {
-    transform: scale(0.96);
-}
-
 @media (max-width: 600px) {
 
     #languageBtn {
@@ -510,6 +512,46 @@ body[data-language="en"] .english-name {
     #languageBtn:active {
         background-color: #C29A62;
         color: #171411;
+    }
+
+}
+@media (max-width: 700px) {
+
+    .menu-layout {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 20px;
+        padding: 12px;
+    }
+
+    .menu-sidebar {
+        width: 100% !important;
+        position: static !important;
+        padding: 15px !important;
+        box-sizing: border-box;
+    }
+
+    .menu-sidebar h3 {
+        text-align: center !important;
+        margin-bottom: 15px;
+    }
+
+    .menu-tab {
+        width: 100% !important;
+        padding: 12px !important;
+        text-align: center !important;
+        margin-bottom: 8px;
+    }
+
+    .menu-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .menu-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px;
     }
 
 }
