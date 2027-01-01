@@ -414,3 +414,102 @@ footer {
     }
 
 }
+
+/* Language Button */
+
+#languageBtn {
+    background: transparent;
+    color: #C29A62;
+    border: 1px solid #8F6B40;
+
+    padding: 9px 22px;
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    font-family: 'Tajawal', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+
+    margin-top: 18px;
+}
+
+#languageBtn:hover {
+    background-color: #C29A62;
+    color: #171411;
+    border-color: #C29A62;
+}
+
+
+/* English Direction */
+
+body[data-language="en"] .menu-layout {
+    direction: ltr;
+}
+
+body[data-language="en"] .menu-tab {
+    text-align: left;
+}
+
+body[data-language="en"] .menu-sidebar h3 {
+    text-align: left;
+}
+
+
+/* Hide English secondary names */
+
+body[data-language="en"] .english-name {
+    display: none;
+}
+
+
+/* Meat items */
+
+.meat-item {
+    grid-template-columns: 1fr auto;
+}
+
+.meat-item span:nth-child(2) {
+    color: #d8bd91;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* Mobile Language Button */
+
+@media (max-width: 600px) {
+
+    #languageBtn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: fit-content;
+        min-width: 105px;
+        height: 38px;
+
+        margin: 18px auto 0;
+        padding: 6px 18px;
+
+        font-size: 13px;
+        white-space: nowrap;
+
+        border-radius: 25px;
+        border: 1px solid #8F6B40;
+
+        background: transparent;
+        color: #C29A62;
+
+        transform: none;
+    }
+
+    #languageBtn:active {
+        background-color: #C29A62;
+        color: #171411;
+    }
+
+}
