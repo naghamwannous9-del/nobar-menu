@@ -15,6 +15,9 @@
         <P>اواديس نوبار جولفايان</P>
         <br><br>
         <p>GOOD FOOD. GREAT MOMENTS</p> 
+        <button id="languageBtn" onclick="toggleLanguage()">
+    English
+       </button>
     </header>
 <main class="menu-layout">
 
@@ -56,12 +59,18 @@
 
       
         <div class="menu-category">
-            <h3 class="category-title">COLD SANDWICHES | السندويشات الباردة</h3>
+           <h3 class="category-title"
+    data-ar="السندويشات الباردة"
+    data-en="COLD SANDWICHES">
+    السندويشات الباردة
+          </h3>
 
             <div class="menu-grid">
                 <div class="item">
                     <div class="item-info">
-                        <h3>بسطرما</h3>
+                       <h3 data-ar="بسطرما" data-en="Pastrami">
+                                           بسطرما
+                       </h3>
                         <p class="english-name">PASTRAMI</p>
                         <div class="prices">
                             <div class="price-row"><span>صمون كبير</span><span>250</span></div>
@@ -75,7 +84,12 @@
                         <h3>حبش مدخن</h3>
                         <p class="english-name">SMOKED TURKEY</p>
                         <div class="prices">
-                            <div class="price-row"><span>صمون كبير</span><span>200</span></div>
+<div class="price-row">
+    <span data-ar="صمون كبير" data-en="Large bread">
+        صمون كبير
+    </span>
+    <span>250</span>
+</div>
                             <div class="price-row"><span>صمون صغير</span><span>150</span></div>
                         </div>
                     </div>
